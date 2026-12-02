@@ -24,8 +24,8 @@ Smart Task Manager is a web-based productivity application designed to help user
 | Local Storage | Saving Task Data |
 
 ## 🌐 Live Project
+Open Smart Task Manager
 
-**Try Smart Task Manager:**
 
 https://coruscating-lollipop-18daa1.netlify.app/
 
