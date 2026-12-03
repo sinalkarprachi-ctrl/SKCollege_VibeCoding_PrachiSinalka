@@ -1,78 +1,114 @@
-SMART TASK MANAGER
-Organize Your Work. Manage Your Time. Stay Productive.
+# SMART TASK MANAGER
 
-Smart Task Manager is a web-based productivity application designed to help users organize their daily activities, manage priorities and track their work efficiently.
+#Organize Your Work. Manage Your Time. Stay Productive.
 
-## 🚀 Key Features
+Smart Task Manager is a web-based productivity application designed to help users organize their daily activities, manage priorities, and keep track of their tasks in one place.
 
-- Create and manage daily tasks.
-- Edit and delete existing tasks.
-- Mark tasks as completed.
-- Set task priorities.
-- Search and filter tasks.
-- Track completed and pending tasks.
-- Save tasks using Local Storage.
-- Responsive interface for different devices.
+The application provides a simple and convenient way to manage everyday work, monitor progress, and stay organized without using complicated tools.
 
-## 🛠️ Technologies Used
+## # Live Website
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website Structure |
-| CSS3 | Styling and Responsive Design |
-| JavaScript | Application Functionality |
-| Local Storage | Saving Task Data |
+https://taskflow-manager-mjmh.onrender.com/
 
-## 🌐 Live Project
-Open Smart Task Manager
+# About the Project
 
+Managing multiple tasks every day can become difficult without proper organization.
 
-https://coruscating-lollipop-18daa1.netlify.app/
+Smart Task Manager aims to solve this problem by providing a single platform where users can create tasks, update their work, set priorities, and track completed activities.
 
-## 💻 How to Run
+The interface is designed to be simple, practical, and easy to use.
 
-1. Download or clone this repository.
-2. Open the Smart-Task-Manager folder.
-3. Open index.html in your browser.
-4. Start managing your daily tasks.
+# Key Features
 
-## 🤖 AI Development Prompts
+- **Add Tasks:** Create new tasks for daily activities.
+- **Edit Tasks:** Update existing task details whenever required.
+- **Delete Tasks:** Remove tasks that are no longer needed.
+- **Task Completion:** Mark tasks as completed.
+- **Priority Management:** Set priorities to organize important work.
+- **Search Tasks:** Quickly find specific tasks.
+- **Task Filtering:** Separate completed and pending tasks.
+- **Progress Tracking:** Monitor task completion.
+- **Local Storage:** Save tasks in the browser.
+- **Responsive Design:** Access the application on different screen sizes.
 
-### 1. Project Planning
-"Develop a Smart Task Manager that helps users organize daily activities, track work and improve productivity. Focus on practical features rather than a basic to-do list."
+## ⚙️ How It Works
 
-### 2. UI Design
-"Create a professional, modern and responsive dashboard using HTML, CSS and JavaScript. Make the interface suitable for students and working professionals."
+1. Open the Smart Task Manager website.
+2. Add a task with the required details.
+3. Organize tasks according to priority.
+4. Update or edit tasks whenever required.
+5. Mark tasks as completed after finishing them.
+6. Track your pending and completed activities.
 
-### 3. Task Management
-"Implement functionality to add, edit, delete and complete tasks. Ensure that all task operations work correctly."
+# 🛠️ Technologies Used
 
-### 4. Productivity Features
-"Add task priorities, search, filters and task progress tracking to make the application more useful."
+| Technology    | Purpose                     |
+| ------------- | --------------------------- |
+| HTML          | Website structure           |
+| CSS           | Styling and layout          |
+| JavaScript    | Application functionality   |
+| Local Storage | Saving tasks in the browser |
+| Render        | Website deployment          |
+| GitHub        | Source code management      |
+| ChatGPT       | Development assistance      |
 
-### 5. Data Storage
-"Implement Local Storage to save tasks so that users can access their saved tasks after refreshing the browser."
+# 📸 Screenshots
 
-## 🎯 Project Objective
+Project screenshots are available in this repository.
 
-The objective is to create a simple and practical productivity platform that helps users manage their responsibilities, organize daily work and monitor task completion.
+## 🤖 AI Development Assistance
 
-## 👩‍💻 Developed By
+AI tools were used as development assistance for project planning, coding, debugging, and improving the application.
 
-**Prachi Sinalkar**
+### AI Prompts Used
 
-SY BSc Data Science
+**1. Project Planning**
 
-**Competition:** AI Product Builder Bootcamp – Vibe Coding
+Help me create a professional Smart Task Manager web application using HTML, CSS, and JavaScript. The application should help users organize daily activities, manage priorities, and track their productivity.
+
+**2. Task Management**
+
+Develop functionality to add, edit, delete, and complete tasks. Make sure users can manage their daily activities easily.
+
+**3. Priority Management**
+
+Add a priority management feature that allows users to organize tasks based on their importance.
+
+**4. Search and Filtering**
+
+Implement search and filtering options so users can find tasks and view completed and pending activities separately.
+
+**5. Testing and Improvements**
+
+Review the complete application, test all features, fix errors, and improve the user experience. Make the application responsive for desktop and mobile devices without removing existing functionality.
+
+## 💻 How to Run Locally
+
+1. Clone or download this repository.
+2. Open the `Smart-Task-Manager` folder in VS Code.
+3. Locate the `index.html` file.
+4. Open it in your web browser.
+5. Start managing your tasks.
 
 ## 🔮 Future Improvements
 
-- Calendar integration.
-- Task reminders.
-- Weekly productivity reports.
-- Advanced task analytics.
-- Export task reports.
+- Calendar-based task scheduling.
+- Task deadline reminders.
+- Advanced productivity analytics.
+- Weekly and monthly progress reports.
+- Cloud-based task synchronization.
 
-## 📌 Project Status
+## 👩‍💻 Project Information
 
-Completed – Academic Web Development Project.
+| Detail       | Information                               |
+| ------------ | ----------------------------------------- |
+| Project Name | Smart Task Manager                        |
+| Developed By | Prachi Sinalkar                           |
+| Course       | SY BSc Data Science                       |
+| Competition  | AI Product Builder Bootcamp – Vibe Coding |
+| Project Type | Web Development / Productivity            |
+| Deployment   | Render                                    |
+
+---
+
+**Developed as part of my learning journey in web development and data science.**
